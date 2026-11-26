@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.backup
+src/dashboard_before_live.py
+outputs/*.npy
+.ipynb_checkpoints/
+dataset/processed/*.npy
